@@ -10,7 +10,7 @@ public class Main {
         User user3 = new User(3, "Advait", "advait@gmail.com", "0903");
 
 
-        System.out.println(user2.getUsername());
-        System.out.println(user2.getId());
+        System.out.println(user1.getUsername());
+        System.out.println(user1.getId());
     }
 }
