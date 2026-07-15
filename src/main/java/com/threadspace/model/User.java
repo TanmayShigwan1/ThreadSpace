@@ -27,6 +27,10 @@ public class User {
         return  id;
     }
 
+    public String getEmail(){
+        return email;
+    }
+
 
     /*
     * id = 30;
