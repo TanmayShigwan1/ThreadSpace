@@ -15,11 +15,38 @@ public class ForumService {
         }
         User user=new User(nextUserId,username,email,password);
 
+
             users.add(user);
             nextUserId++;
             System.out.println("Registration Successful!");
         }
+
+
+
+    public void showAllUsers() {
+
+        System.out.println("DEBUG: Users in list = " + users.size());
+
+        if (users.isEmpty()) {
+            System.out.println("No users registered.");
+            return;
+        }
+
+        System.out.println("\n========== Registered Users ==========");
+
+        for (User user : users) {
+
+            System.out.println(
+                    "ID: " + user.getId() +
+                            " | Username: " + user.getUsername() +
+                            " | Email: " + user.getEmail()
+            );
+        }
     }
+    }
+
+
+
 
    /*
    *   User enters details
